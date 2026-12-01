@@ -8,13 +8,38 @@ from __future__ import annotations
 
 import re
 from collections.abc import Callable, Mapping
+from decimal import Decimal, InvalidOperation
 from pathlib import Path
 from typing import Literal
 
 import yaml
 from pydantic import BaseModel
 
-Transform = Literal["none", "strip", "lower", "upper", "title", "digits_only"]
+Transform = Literal["none", "strip", "lower", "upper", "title", "digits_only", "money", "email"]
+
+_EMAIL = re.compile(r"^[^@\s]+@[^@\s]+\.[^@\s]+$")
+
+
+def _money(value: str) -> str:
+    """'£1,200.00', '1200', '1,200' -> '1200.00'. Anything else is an error, not a guess."""
+    cleaned = value.strip().replace("£", "").replace(",", "")
+    if not cleaned:
+        return ""
+    try:
+        amount = Decimal(cleaned)
+    except InvalidOperation as exc:
+        raise ValueError(f"{value.strip()!r} is not an amount") from exc
+    if amount < 0:
+        raise ValueError(f"{value.strip()!r} is negative")
+    return f"{amount:.2f}"
+
+
+def _email(value: str) -> str:
+    cleaned = value.strip().lower()
+    if cleaned and not _EMAIL.match(cleaned):
+        raise ValueError(f"{value.strip()!r} is not an email address")
+    return cleaned
+
 
 _TRANSFORMS: dict[str, Callable[[str], str]] = {
     "none": lambda v: v,
@@ -23,6 +48,8 @@ _TRANSFORMS: dict[str, Callable[[str], str]] = {
     "upper": lambda v: v.strip().upper(),
     "title": lambda v: v.strip().title(),
     "digits_only": lambda v: re.sub(r"\D", "", v),
+    "money": _money,
+    "email": _email,
 }
 
 
@@ -54,7 +81,10 @@ def apply(spec: MappingSpec, row: Mapping[str, str]) -> dict[str, str | None]:
     out: dict[str, str | None] = {}
     for f in spec.fields:
         raw = row.get(f.source)
-        value = _TRANSFORMS[f.transform](raw) if raw is not None else None
+        try:
+            value = _TRANSFORMS[f.transform](raw) if raw is not None else None
+        except ValueError as exc:
+            raise MappingError(f"{f.source}: {exc}") from exc
         if not value:
             if f.required:
                 raise MappingError(f"{spec.entity}: required field '{f.source}' is blank")

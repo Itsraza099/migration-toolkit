@@ -24,4 +24,4 @@ no way back. The toolkit should make each of those visible before cutover.
 - Exact-match dedupe only: misses "Acme Widgets Ltd" vs "Acme Widgets Limited".
 
 ## Consequences
-Thresholds (92 / 75) are guesses until tested against labelled sample data.
+Thresholds were later tuned against the sample data (92 / 84, with core-name scoring); see [decision 0002](0002-safe-load-design.md).

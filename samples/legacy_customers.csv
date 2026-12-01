@@ -1,6 +1,286 @@
 CustID,Company Name,Contact Email,Sort Code,Account No,Annual Value
-1001,  Acme Widgets Ltd ,SALES@ACME.CO.UK,12-34-56,12345678,1200.00
-1002,acme widgets limited,accounts@acme.co.uk,12 34 56,12345678,1200.00
-1003,Brightside Bakery,hello@brightside.example,,,450.50
-1004,,orphan@example.com,20-00-00,55779911,
-1005,Northwind Traders,ops@northwind.example,40-47-84,7654321,3000
+10004,Acme uBilders & Co,,,,38850.00
+10010,Bluebell Logistics Ltd,,089205,94880825,55150
+10011,  willow bakery & co ,hello@willowbakeryco.example,08-92-24,79469261,"21,450.00"
+10014,Silverline Joinery Group,hello@silverlinejoineryg.example,01 66 74,24981420,"30,750.00"
+10018,Brightwater Design & oC,hello@brightwaterdesignc.example,20 00 00,91281135,"£53,100"
+10020,  valley logistics ltd ,hello@valleylogisticsltd.example,016419,31761542,5700.00
+10027,Saffron Aanlytics Limited,hello@saffronanalyticsli.example,10 01 78,61011452,10900.00
+10034,Bleubell Legal & Co,hello@bluebelllegalco.example,01 42 16,83754237,31850.00
+10042,Redwood Studio,hello@redwoodstudio.example,100744,68784570,
+10045,Juniper Engineering Limited,hello at juniperengineering.example,998917,32445590,42300
+10053,Copperfield  Joinery Group,hello@copperfieldjoinery.example,400092,99724966,"30,000.00"
+10058,Harbour  Consulting & Co,hello@harbourconsultingc.example,40-00-17,00657646,"4,500.00"
+10059,Northwind Bakery Group,hello@northwindbakerygro.example,10-00-99,05936063,27500
+10061,SAFFRON CONSULTING LIMITED,hello@saffronconsultingl.example,04 05 46,95043584,11900
+10065,  lantern motors ltd ,hello@lanternmotorsltd.example,01 07 39,20931993,22500.00
+10069,Redwood Health,HELLO@REDWOODHEALTH.EXAMPLE,,,"£49,050"
+10076,Hawthorn Legal Limited,hello@hawthornlegalltd.example,20-00-00,04951165,"£52,850"
+10081,Westbrook Motors Limited,hello@westbrookmotorslim.example,08-94-04,14304297,29000
+10084,Saffron Joinery Limited,hello@saffronjoineryltd.example,40-01-69,82026120,11850
+10093,Elm Labs Group,hello@elmlabsgroup.example,040922,62878107,8200.00
+10099,Dovetail Print Ltd,hello@dovetailprintltd.example,,,8950.00
+10107,Elm Motors Ltd,hello@elmmotorslimited.example,04-12-59,42147814,17500
+10115,Harbour Ventures Group,hello@harbourventuresgro.example,089523,99645120,"22,750.00"
+10120,Granite Travel,hello at granitetravel.example,04 11 73,55439445,"17,150.00"
+10125,Westbrook  Consulting,HELLO@WESTBROOKCONSULTIN.EXAMPLE,200001,58514975,"26,750.00"
+10127,Copperfiled Engineering Group,accounts@copperfieldenginee.example,400189,01289888,19050.00
+10129,Brightwater Studio Limited,hello@brightwaterstudiol.example,04-09-55,31205144,"£51,200"
+10134,Thistle Motor s& Co,hello@thistlemotorsco.example,010296,47738693,49900
+10136,Willow  Labs Ltd,hello@willowlabsltd.example,400074,09844708,"£49,600"
+10139,Willwo Legal Ltd,hello@willowlegalltd.example,,,16350.00
+10144,Redwood Design &C o,HELLO@REDWOODDESIGNCO.EXAMPLE,16573,63411539,"48,550.00"
+10151,Meadow Consulting&  Co,hello@meadowconsultingco.example,04 04 13,25866809,"47,400.00"
+10157,Pemberton Bakery Group,hello@pembertonbakerygro.example,40 00 14,17399367,"£53,100"
+10165,Saffron Systems Ltd,hello@saffronsystemslimi.example,40-00-38,00015881,
+10171,Kestrel Dental iLmited,hello@kestreldentallimit.example,041268,23173823,56150
+10179,Ironbridge Labs & Co,,10-04-38,45692955,3250
+10187,Orchar dConsulting & Co,hello@orchardconsultingc.example,40-00-13,65937523,15250.00
+10188,Fernhill  Motors Group,accounts@fernhillmotorsgrou.example,,,"£20,850"
+10194,Riverside Builders Group,hello@riversidebuildersg.example,,,"18,500.00"
+10200,Ironbridge Freight Limited,hello@ironbridgefreightl.example,400188,92001136,"20,850.00"
+10205,Foxglove  Analytics Group,hello@foxgloveanalyticsg.example,,,38950.00
+10214,DOVETAIL DESIGN & CO,hello@dovetaildesignco.example,20 00 01,70851485,"22,050.00"
+10223,Lantern Design Limited,accounts@lanterndesignlimit.example,200001,48413673,38950
+10230,Granite  Bakery,hello@granitebakery.example,40 00 10,18500967,"13,400.00"
+10237,Pemberton  Builders Group,accounts@pembertonbuildersg.example,,,"£15,850"
+10244,Foxgolve Systems & Co,hello@foxglovesystemsco.example,,,"49,200.00"
+10245,Harbour Builders Limited,,040854,98390624,"5,750.00"
+10247,Westbrook  Analytics & Co,HELLO@WESTBROOKANALYTICS.EXAMPLE,08-95-01,29992610,46900.00
+10253,Northwind Motosr Ltd,hello@northwindmotorsltd.example,01-25-71,09755837,45350.00
+10254,Larkpsur Builders & Co,HELLO@LARKSPURBUILDERSCO.EXAMPLE,,,51550.00
+10262,Granite  Freight,hello@granitefreight.example,089046,89257188,
+10270,Valley  Systems Limited,hello@valleysystemslimit.example,10-02-11,77885120,55200
+10273,Fernhill Logistic sLtd,hello@fernhilllogisticsl.example,08 97 26,94122988,"27,450.00"
+10279,BLUEBELL DENTAL,hello@bluebelldental.example,99 12 89,46414672,31150.00
+10281,  saffron motors group ,hello@saffronmotorsgroup.example,,,13300
+10288,Acme Analytics,hello@acmeanalytics.example,400186,57072678,
+10290,Redwood Denta l& Co,hello@redwooddentalco.example,,,34800.00
+10294,Larkspur Joinery Limtied,hello@larkspurjoinerylim.example,08-90-20,65955996,12600.00
+10300,Westbroko Freight Ltd,accounts@westbrookfreightlt.example,040504,39872037,"£35,650"
+10303,Ironbridge Ventures Ltd,hello@ironbridgeventures.example,011677,11066180,
+10311,Meadow Bakery Limited,HELLO@MEADOWBAKERYLTD.EXAMPLE,200002,79025199,43700
+10320,Fernhill Design & Co,hello@fernhilldesignco.example,10-03-01,12124559,51350.00
+10324,Orchard Heatlh & Co,accounts@orchardhealthco.example,991421,36792162,"£39,700"
+10328,Foxlgove Travel,hello@foxglovetravel.example,400042,12706687,59200
+10334,Dovetial Software,hello@dovetailsoftware.example,10 00 38,24173290,"£27,200"
+10336,Kestrel  Media Group,hello@kestrelmediagroup.example,089355,61317305,33450
+10345,Orchard Florist Ltd,hello@orchardfloristltd.example,10 07 29,57799884,57650
+10348,Saffron Freight Ltd,hello@saffronfreightlimi.example,99 73 33,31234129,55750.00
+10354,Kestrel Builders &C o,hello@kestrelbuildersco.example,100445,29773040,2150.00
+10359,Juniper Florsit & Co,hello@juniperfloristco.example,400146,86013627,"£39,750"
+10360,Acme  Works & Co,hello@acmeworksco.example,08-92-60,02185965,54750.00
+10369,LARKSPUR JOINERY LTD,hello@larkspurjoineryltd.example,400065,79514406,1100
+10374,Foxglove Analytics Ltd,hello@foxgloveanalyticsl.example,40647,78915565,24100
+10376,Grnaite Motors,HELLO@GRANITEMOTORS.EXAMPLE,089445,53995382,"46,450.00"
+10385,HAWTHORN LABS GROUP,HELLO@HAWTHORNLABSGROUP.EXAMPLE,100215,49709267,42800.00
+10393,Ironbrideg Joinery & Co,hello@ironbridgejoineryc.example,40874,73795919,"£16,950"
+10397,Silverline oMtors Limited,hello@silverlinemotorsli.example,10-08-01,67586961,"15,200.00"
+10399,Bluebell Foods Limited,hello@bluebellfoodsltd.example,08 91 20,99971632,48550
+10406,Willow Print Ltd,hello@willowprintlimited.example,40427,84904054,"33,900.00"
+10415,Willow Travel Group,hello@willowtravelgroup.example,08 92 06,33497392,6500
+10417,Saffron Labs Group,hello@saffronlabsgroup.example,01 63 87,47814357,"46,800.00"
+10425,Willow Analytics Ltd,hello@willowanalyticsltd.example,08 95 84,44827344,
+10433,Silverline Dental Ltd,hello@silverlinedentallt.example,016489,35089192,24600.00
+10434,Dovetail JoineryG roup,hello@dovetailjoinerygro.example,99 53 53,55632056,
+10435,FOXGLOVE DESIGN GROUP,hello@foxglovedesigngrou.example,40 00 59,37347855,"43,200.00"
+10438,  copperfield software ltd ,ACCOUNTS@COPPERFIELDSOFTWAR.EXAMPLE,04-05-39,71764880,"£48,600"
+10440,Orchard Trvael,hello@orchardtravel.example,,,"£43,700"
+10447,Northwind Studio Limited,hello@northwindstudiolim.example,,,22100.00
+10454,Brightwater  Print Limited,accounts@brightwaterprintli.example,99 00 99,64464591,"£24,600"
+10455,Brightwater Systems & Co,hello@brightwatersystems.example,,,"47,700.00"
+10464,Larkspur  Engineering,ACCOUNTS@LARKSPURENGINEERIN.EXAMPLE,,,"12,200.00"
+10468,Saffron  Health Group,hello@saffronhealthgroup.example,100342,14051877,"19,150.00"
+10469,Westbrook Consulting Limited,accounts@westbrookconsultin.example,20-00-01,45220238,24100
+10471,OAKRIDGE CONSULTING LIMITED,hello@oakridgeconsulting.example,040928,65629888,48600
+10478,Fernhill Print Limited,hello@fernhillprintltd.example,01 26 39,47995122,"£3,700"
+10487,Brightwater  Motors Limited,hello@brightwatermotorsl.example,01 02 97,51405180,"£5,100"
+10490,Saffron Bakery Limited,hello@saffronbakerylimit.example,,,57650.00
+10496,GraniteP rint,hello@graniteprint.example,041171,88126357,11350
+10504,IRONBRIDGE ANALYTICS & CO,hello@ironbridgeanalytic.example,012635,36985716,"17,000.00"
+10512,Dovetail Trvael,hello@dovetailtravel.example,012192,76263134,13750.00
+10519,Kestrel Builders Limited,hello@kestrelbuildersltd.example,996728,29934109,"£59,100"
+10521,Bluebell Studio Limited,hello@bluebellstudiolimi.example,01-29-35,09721851,"27,050.00"
+10527,Hawthorn  Analytics & Co,hello@hawthornanalyticsc.example,08 96 18,72530524,"£37,850"
+10531,Bluebell Helath,hello@bluebellhealth.example,01 55 87,48973149,
+10533,Meadow Studio Ltd,hello@meadowstudiolimite.example,10 01 55,96658479,"20,550.00"
+10542,  dovetail foods & co ,hello@dovetailfoodsco.example,,,42150.00
+10543,Harbour Travel Limited,HELLO@HARBOURTRAVELLIMIT.EXAMPLE,,,"35,500.00"
+10547,Brightwater  Dental & Co,hello@brightwaterdentalc.example,04-08-74,57534668,"£9,950"
+10549,Pemberton Foods & Co,hello@pembertonfoodsco.example,013277,17217778,17600.00
+10554,  dovetail print group ,accounts@dovetailprintgroup.example,20-00-01,55081637,11900.00
+10562,Ironbridge Analytics rGoup,hello@ironbridgeanalytic.example,400023,63952114,"£1,700"
+10571,  acme logistics ltd ,hello@acmelogisticsltd.example,01-66-06,47273720,"£42,150"
+10574,Dovetail Foods Limited,hello@dovetailfoodslimit.example,400139,22838656,11950.00
+10578,MEADOW SOFTWARE & CO,hello@meadowsoftwareco.example,01-65-72,00983918,36400.00
+10579,Valley Builders,hello@valleybuilders.example,99-71-24,17127675,"£56,350"
+10584,Lantern Media & Co,hello@lanternmediaco.example,10 02 16,43640990,"10,000.00"
+10585,Orchard  Builders Limited,hello@orchardbuilderslim.example,01 36 89,56573375,"12,850.00"
+10594,Foxglove Logistics Ltd,hello@foxglovelogisticsl.example,01 23 66,72196823,"£29,500"
+10595,Oarkidge Media,hello@oakridgemedia.example,,,"49,000.00"
+10598,Habrour Health Limited,,99 65 70,82060150,"23,250.00"
+10600,Larkspur Print Ltd,hello@larkspurprintlimit.example,10 02 99,28449754,18200
+10604,Underwoo dLabs,accounts@underwoodlabs.example,200002,39252584,"33,350.00"
+10610,,hello@orchardfoods.example,10-08-48,52477673,"38,400.00"
+10616,Copperfeild Engineering,accounts@copperfieldenginee.example,08 99 36,87648524,
+10621,  willow studio limited ,hello@willowstudiolimite.example,08-92-55,00222969,5850
+10623,Cobalt Consulting Ltd,accounts@cobaltconsultinglt.example,,,"22,300.00"
+10625,COBALT MEDIA & CO,hello@cobaltmediaco.example,89156,18859654,£750
+10627,Rivesride Joinery & Co,,20 00 02,42542773,9050
+10636,Unedrwood Print Ltd,hello@underwoodprintltd.example,08 95 39,36171428,10000.00
+10639,  juniper works ltd ,hello@juniperworksltd.example,01-06-15,69192316,"£48,500"
+10646,Thislte Works,hello@thistleworks.example,01 34 50,67907156,1750.00
+10650,Hawthorn  Health,hello@hawthornhealth.example,01 46 49,23496053,9950
+10652,Silverline  Bakery Ltd,hello@silverlinebakerylt.example,200001,56142974,"£58,950"
+10658,Kestre lWorks Group,hello@kestrelworksgroup.example,20-00-01,93522717,4950.00
+10663,Saffron Motors & Co,hello@saffronmotorsco.example,089344,11799397,"59,150.00"
+10670,Orchard Dental Gruop,hello@orcharddentalgroup.example,04-05-85,17990651,"26,600.00"
+10679,Cobalt  Analytics Limited,hello@cobaltanalyticslim.example,12581,65250648,3050
+10687,Ironbridge Joinery Limited,accounts@ironbridgejoineryl.example,08 93 53,38909898,"£27,450"
+10696,Valley Food s& Co,hello@valleyfoodsco.example,,,n/a
+10700,Thistle Engineering Limited,hello@thistleengineering.example,04 04 08,12479034,
+10705,Valley Consulting,,20 00 00,61613820,"15,750.00"
+10711,BluebellT ravel,,400081,47228600,"£47,000"
+10716,Northwind Motors Ltd,hello@northwindmotorslim.example,10-10-95,77603109,"19,800.00"
+10724,Cobalt Software Limited,hello@cobaltsoftwareltd.example,04 09 73,52870341,50750
+10729,Underwood Floirst Ltd,hello@underwoodfloristlt.example,20-00-01,74307518,45250
+10734,Ironbridge Freight Ltd,hello@ironbridgefreightl.example,01-02-61,17899893,44500
+10741,Underwood Dental Group,hello@underwooddentalgro.example,,,20950.00
+10749,Bluebell Motor s& Co,hello@bluebellmotorsco.example,10-04-99,64165728,"£47,150"
+10756,Ironbridge Mootrs Group,hello@ironbridgemotorsgr.example,08-92-01,26132635,"5,000.00"
+10757,Undewrood Health Group,HELLO@UNDERWOODHEALTHGRO.EXAMPLE,08-94-16,68146045,38350.00
+10765,Cobalt  Builders Group,hello@cobaltbuildersgrou.example,08-91-78,80981550,"£27,800"
+10771,Thistle Dental,hello@thistledental.example,08-94-69,35138701,22750.00
+10774,Lantern  Print Limited,hello@lanternprintlimite.example,08 90 13,75924289,"£39,350"
+10779,Underwood Analytics & Co,hello@underwoodanalytics.example,12074,59424613,"£2,500"
+10781,Hawthorn Dental Limited,accounts@hawthorndentallimi.example,100164,34427171,36950.00
+10786,Hawtohrn Design & Co,hello@hawthorndesignco.example,400181,83785033,n/a
+10791,RedwoodD ental,hello@redwooddental.example,,,
+10798,Bluebell Foods Group,hello@bluebellfoodsgroup.example,089352,31499046,"£48,350"
+10807,Kestrel Analytics Gropu,hello@kestrelanalyticsgr.example,10 05 52,11794216,"14,250.00"
+10808,Foxglove  Legal & Co,hello@foxglovelegalco.example,089444,02071341,"£51,850"
+10816,Valley  Bakery & Co,hello@valleybakeryco.example,100273,63538199,"£36,850"
+10817,Silverline Health & Co,hello@silverlinehealthco.example,01 10 49,30227227,"£50,750"
+10821,Elm Works Group,HELLO@ELMWORKSGROUP.EXAMPLE,,,"7,500.00"
+10823,Redwood Studio Ltd,hello@redwoodstudioltd.example,041133,08011281,30350
+10829,Northwind  Media Ltd,hello@northwindmedialtd.example,10 00 91,33557144,"43,600.00"
+10836,Juniper Media,hello@junipermedia.example,08 94 80,42446143,11850.00
+10843,Thistle Venutres Group,hello@thistleventuresgro.example,200001,97738129,"26,400.00"
+10846,Willow Software Gruop,accounts@willowsoftwaregrou.example,10 06 04,55779387,48200
+10847,Cobalt oWrks & Co,hello@cobaltworksco.example,99-52-84,83907467,59900.00
+10855,Willow Health Group,accounts at willowhealthgroup.example,01 58 47,55622526,"20,150.00"
+10864,Saffron  Dental,hello@saffrondental.example,041304,79204211,"£58,700"
+10872,Granite Labs,HELLO@GRANITELABS.EXAMPLE,08-90-31,02057051,35100
+10878,Copperfield Builders & Co,,08 98 88,29937138,48550
+10886,Juniper Buidlers & Co,hello@juniperbuildersco.example,400134,79684255,22450.00
+10892,  thistle travel group ,hello@thistletravelgroup.example,100553,40510379,"£46,650"
+10901,Bulebell Systems Group,hello@bluebellsystemsgro.example,08-96-92,53919928,38300
+10910,  northwind legal limited ,hello@northwindlegallimi.example,10-00-52,61373311,38250
+10914,Quaysied Design,hello@quaysidedesign.example,089461,75827616,"44,300.00"
+10918,Northwind Logistics Group,hello@northwindlogistics.example,200000,58096104,"£50,050"
+10919,  cobalt systems ltd ,hello@cobaltsystemsltd.example,20 00 01,22195792,£800
+10927,Brightwaetr Builders Group,hello@brightwaterbuilder.example,10 04 46,89379373,"£24,600"
+10932,Harbour Design Limited,hello@harbourdesignlimit.example,89182,77002769,"20,550.00"
+10933,Oakridge  Freight Limited,hello@oakridgefreightlim.example,,,53350.00
+10935,Riverside Dentla & Co,accounts@riversidedentalco.example,08 91 24,87212484,22550.00
+10942,Ironbridge Ventures & Co,hello@ironbridgeventures.example,40 00 98,43013049,"£11,800"
+10951,Lantern  Media,HELLO@LANTERNMEDIA.EXAMPLE,99 83 02,94642708,"53,350.00"
+10955,Dovetail Dental,hello@dovetaildental.example,041122,12024095,"£31,550"
+10962,Copperfield Studio Ltd,hello@copperfieldstudiol.example,400143,08635005,850.00
+10964,Copperfield Works Group,hello@copperfieldworksgr.example,99 47 60,77691696,"34,600.00"
+10965,Underwood Motors,hello@underwoodmotors.example,04 07 93,16441993,30100.00
+10972,Fernhill Flroist Ltd,hello@fernhillfloristltd.example,089128,11057592,n/a
+10979,Underwood Freight Group,HELLO@UNDERWOODFREIGHTGR.EXAMPLE,200000,07451493,"£13,350"
+10981,Dovteail Works & Co,,04-08-14,57602806,"48,550.00"
+10984,Bluebell Dental Ltd,hello@bluebelldentalltd.example,08 90 24,21451913,13800.00
+10991,Orchard  Works Ltd,hello@orchardworksltd.example,04-05-45,69157945,57550.00
+10995,ELM FLORIST GROUP,HELLO@ELMFLORISTGROUP.EXAMPLE,40 01 19,58379033,£650
+11003,ACME PRINT & CO,hello@acmeprintco.example,01 27 09,57741387,"£17,750"
+11012,Quayside  Logistics & Co,accounts@quaysidelogisticsc.example,040486,67307024,51450
+11021,Fernhill Labs Group,hello@fernhilllabsgroup.example,,,17350.00
+11023,Dovetail Health Ltd,hello@dovetailhealthlimi.example,89702,10450909,"33,500.00"
+11029,Underwood  Design Ltd,hello@underwooddesignltd.example,01-04-51,60435992,"40,700.00"
+11037,Cobalt Works Gorup,hello@cobaltworksgroup.example,40-00-36,27887256,12950.00
+11044,Grainte Media,HELLO@GRANITEMEDIA.EXAMPLE,20 00 00,06492355,"£17,350"
+11052,Kestrel  Studio Ltd,hello@kestrelstudioltd.example,20 00 01,06510353,12550.00
+11061,Bluebell Engineering,hello@bluebellengineerin.example,994078,03045048,"2,000.00"
+11065,KestrelP rint,accounts@kestrelprint.example,041188,43717792,23700.00
+11071,Hawthorn  Foods & Co,accounts@hawthornfoodsco.example,04 09 60,16465366,58150
+11079,Underwood  Studio Limited,hello@underwoodstudiolim.example,,,
+11088,Cobalt  Builders,hello@cobaltbuilders.example,100526,18079350,"41,400.00"
+11093,Willow rFeight,hello@willowfreight.example,100660,62810650,6300
+11098,Elm Builder s& Co,hello@elmbuildersco.example,100929,03649423,5700
+11102,Willow Lgoistics Group,hello@willowlogisticsgro.example,,,"21,400.00"
+11106,Willow Ventures & Co,hello@willowventuresco.example,100073,35745150,33550
+11107,Acme Dental Group,accounts@acmedentalgroup.example,08-94-91,99489564,"£6,100"
+11114,DOVETAIL FOODS LTD,hello@dovetailfoodsltd.example,89398,26799793,28450.00
+11120,Meadow Bakery & Co,hello@meadowbakeryco.example,08 97 26,56363924,23500
+11129,Elm Baekry & Co,hello@elmbakeryco.example,,,"17,700.00"
+11138,Valley Joinrey & Co,ACCOUNTS@VALLEYJOINERYCO.EXAMPLE,01-52-85,77430158,"£48,700"
+11141,THISTLE BUILDERS LIMITED,hello@thistlebuilderslim.example,20-00-02,51381717,30200
+11150,Acme eMdia Group,hello@acmemediagroup.example,200002,95266854,"25,000.00"
+11151,Cobalt Studio Ltd,,04 07 65,22436425,"9,950.00"
+11156,Granite Consulting & Co,hello@graniteconsultingc.example,,,32350
+11164,GRANITE FLORIST & CO,hello@granitefloristco.example,012021,78554489,"£51,500"
+11167,Cobalt  Logistics,accounts@cobaltlogistics.example,40-01-65,89712445,30600
+11175,BRIGHTWATER LABS LTD,hello@brightwaterlabsltd.example,040990,63637163,7000
+11179,Ironbridge  Florist Group,ACCOUNTS@IRONBRIDGEFLORISTG.EXAMPLE,200001,87338872,"23,350.00"
+11183,Lrakspur Builders,HELLO@LARKSPURBUILDERS.EXAMPLE,,,48800.00
+11192,LarkspurF reight Ltd,hello@larkspurfreightltd.example,10 10 59,88265269,"43,400.00"
+11200,Foxglove  Motors,hello@foxglovemotors.example,,,"£55,700"
+11201,Elm Ventures Ltd,HELLO@ELMVENTURESLIMITED.EXAMPLE,011223,93131445,5950.00
+11203,CobaltF lorist Limited,hello@cobaltfloristlimit.example,,,"£36,900"
+11206,Fernhill Software & Co,accounts at fernhillsoftwareco.example,08 98 31,44172208,11800
+11209,Westbrook Travel & Co,hello@westbrooktravelco.example,,,"£26,850"
+11217,  underwood legal & co ,hello@underwoodlegalco.example,08 90 53,53332754,"£4,200"
+11222,Juniper Labs &C o,hello@juniperlabsco.example,04-06-74,50575272,22050.00
+11230,Juniper rFeight Group,hello@juniperfreightgrou.example,,,"37,700.00"
+11238,  larkspur media limited ,accounts@larkspurmedialimit.example,016040,74533495,56750
+11247,Copeprfield Logistics & Co,hello@copperfieldlogisti.example,,,n/a
+11249,Northwind Studio Ltd,accounts@northwindstudioltd.example,04 10 60,01740526,n/a
+11251,Quayside  Logistics,hello@quaysidelogistics.example,01 51 83,17359414,"46,750.00"
+11253,Acme  Dental Limited,hello@acmedentallimited.example,40-01-89,05197988,"£44,850"
+11261,Oakridge  Foods & Co,hello@oakridgefoodsco.example,10-08-52,40101355,54300.00
+11264,Westbrook Studio,hello@westbrookstudio.example,10 04 82,62504509,"40,150.00"
+11271,Acme  Health & Co,hello@acmehealthco.example,200001,81484680,"34,250.00"
+11272,Bluebell Foods Limited,hello@bluebellfoodslimit.example,20-00-00,79792384,53450
+11280,Saffron Lbas,hello@saffronlabs.example,040587,39153431,"£28,900"
+11286,IRONBRIDGE DESIGN,hello@ironbridgedesign.example,99 62 15,22635955,n/a
+11290,  thistle ventures ltd ,hello@thistleventuresltd.example,,,33200
+11294,Redwood Foods,hello@redwoodfoods.example,10 10 55,78281245,43450
+11297,Cobalt Design Limited,hello@cobaltdesignlimite.example,,,"£3,900"
+11302,Westbrook Ventures Limited,hello@westbrookventuresl.example,200000,80507318,"49,900.00"
+11306,Ironbridge Joinery Group,hello@ironbridgejoineryg.example,04-07-77,18836302,21200.00
+11315,Meadow Motors Ltd,hello@meadowmotorslimite.example,04-10-09,08628706,
+11317,Thistle Joinery Ltd,hello@thistlejoinerylimi.example,,,n/a
+11320,Hawthorn  Consulting,accounts@hawthornconsulting.example,40 00 77,99521851,"23,900.00"
+11326,Kestrel Logistics Ltd,hello@kestrellogisticsli.example,04-12-29,92324880,"36,150.00"
+11328,Riverside  Health Group,hello@riversidehealthgro.example,,,"£40,100"
+11330,Oakridge Engineering & Co,hello@oakridgeengineerin.example,20-00-01,79216839,5550.00
+11336,Ironbridge Florist Limited,hello@ironbridgefloristl.example,10-10-70,29822823,"1,050.00"
+11341,LanternW orks Limited,hello@lanternworkslimite.example,10-06-20,47162988,"£32,650"
+11350,Riverside  Health,,01-01-92,49902555,19950.00
+11359,Underwood  Foods Group,hello@underwoodfoodsgrou.example,20-00-00,05557836,"13,050.00"
+11361,Pemberton  Print Group,hello@pembertonprintgrou.example,10-08-63,05460026,50150
+11367,  oakridge systems & co ,hello@oakridgesystemsco.example,11197,80648630,10700
+11374,Riverside Legal,hello@riversidelegal.example,012122,87343452,"£55,450"
+11383,Larkspur Legal Limited,hello@larkspurlegallimit.example,10-08-41,69543592,5650.00
+11390,Valley Labs Ltd,accounts@valleylabsltd.example,99-37-10,53954939,"7,300.00"
+11397,Lantern Logistics Ltd,hello@lanternlogisticslt.example,,,55800
+11398,Cobalt Motors Limited,,040982,53464419,27450
+11405,Meadow  Analytics Ltd,hello@meadowanalyticsltd.example,10 04 08,32640889,14350.00
+11412,Valley Consulting,hello@valleyconsulting.example,01-14-06,72037946,24350.00
+11418,Granit eMedia,hello@granitemedia.example,010383,94012458,"£50,200"
+11426,Ironbridg eMotors Group,hello@ironbridgemotorsgr.example,40427,18266332,"45,950.00"
+11434,Foxglove Motors,hello@foxglovemotors.example,04 08 31,83799746,36000
+11438,Larkspur Joinery Limited,hello at larkspurjoinerylim.example,089892,49041282,28550.00
+11442,Cobalt  Florist Limited,hello@cobaltfloristlimit.example,08 91 32,06764861,46700.00
+11447,Bluebell Foods Limitde,hello@bluebellfoodslimit.example,08 93 25,35680657,34950.00
+11455,Brightwate rSystems & Co,hello@brightwatersystems.example,99 81 48,54889278,25950
+11461,Riverside Legal,hello@riversidelegal.example,013748,63121836,"9,000.00"
+11467,Silverline Motor sLimited,hello@silverlinemotorsli.example,,,42950.00
+11472,Silverilne Joinery Group,hello@silverlinejoineryg.example,400023,21594788,3400
+11474,Orchard Florist Ltd,hello@orchardfloristltd.example,,,12200
+11478,Copperfield Studio Limited,hello@copperfieldstudiol.example,200001,27224125,41950
+11482,Westbrook Ventures Limited,hello@westbrookventuresl.example,01 20 40,34233601,25050
+11487,Valley Labs Ltd,hello@valleylabsltd.example,40-01-02,45322871,n/a

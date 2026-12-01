@@ -1,0 +1,11 @@
+services:
+  postgres:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: crm
+      POSTGRES_PASSWORD: crm
+      POSTGRES_DB: crm
+    ports: ["5433:5432"]  # 5433 so it can run beside saas-metrics-platform's Postgres
+    volumes: [pgdata:/var/lib/postgresql/data]
+volumes:
+  pgdata:

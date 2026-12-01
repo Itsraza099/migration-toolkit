@@ -17,14 +17,29 @@ and prove it.** Profile, map, dry-run, upsert, de-duplicate and reconcile, with 
 ## What a dry run looks like
 
 ```text
-$ migrate dry-run mappings/customers.yaml samples/legacy_customers.csv --sum "Annual Value"
-DRY RUN — customer → public.customers (nothing written)
-  source rows: 5
-  would load:  4
-  rejected:    1
-  control total Annual Value: 5850.50
-    line 5: customer: required field 'Company Name' is blank
+$ migrate load mappings/customers.yaml samples/legacy_customers.csv
+DRY RUN (nothing was changed) · batch 5cd56b43-…
+  rows read       285
+  inserted        151
+  updated           0
+  linked           63
+  unchanged         0
+  for review       26
+  rejected         45
+  accounted for   285  OK
+  annual value  source £4,295,750.00 · in CRM £4,295,750.00  OK
+
+Needs a person (26): possible duplicates
+  10061    'SAFFRON CONSULTING LIMITED' ~ 'Saffron Consulting Group' (85)
+  10099    'Dovetail Print Ltd' ~ 'Dovetail Print Group' (85)
+  …
+Rejected (45):
+  line 5    10014    bank details: fail the modulus check (probably a typo)
+  line 11   10045    Contact Email: 'hello at juniperengineering.example' is not an email address
+  …
 ```
+
+Run it again with `--apply`, then again: the second run changes nothing.
 
 ## Pipeline
 
@@ -32,44 +47,54 @@ DRY RUN — customer → public.customers (nothing written)
 flowchart LR
     SRC[Legacy CSV export] --> P[Profile]
     P --> M[Map with YAML spec]
-    M --> DR{Dry run}
-    DR -->|report only| R[Reject list +<br/>control totals]
-    DR -->|approved| U[Upsert by legacy_id<br/>tagged batch_id]
-    U --> FM[Fuzzy match<br/>auto / review / new]
-    U --> REC[Reconcile totals]
-    REC --> CUT[Cutover / rollback]
+    M --> B[Bank details<br/>modulus check]
+    B --> DR{Dry run =<br/>real load, rolled back}
+    DR -->|--apply| L[Link, insert or update<br/>with before-images]
+    L --> FM[Match: email, then<br/>fuzzy name: auto / review / new]
+    L --> REC[Reconcile from<br/>the database]
+    REC --> CUT[Cutover or rollback]
 ```
 
 ## Engineering highlights
 
-- **Mappings are data, not code.** A [YAML spec](mappings/customers.yaml) a business analyst
-  can review says which source column becomes which target column.
-- **Duplicates are scored, not guessed.** "Acme Widgets Ltd" vs "ACME widgets ltd" links
-  automatically; "Acme Widgets Limited" goes to a person for review; anything below 75 is new.
+- **The dry run is the real load, rolled back.** Same code, one transaction, cancelled at the
+  end, so the rehearsal can't drift from what `--apply` will do.
+  ([loader.py](src/migration_toolkit/loader.py))
+- **Re-runnable.** Running the same file twice changes nothing; CI checks this on every push.
+- **Reversible.** Every change stores the row's state before it, so `migrate rollback`
+  restores the exact previous CRM. Batches undo newest first, like a stack.
+- **Duplicates are scored, not guessed.** Email match first, then a company-name score that
+  treats "Ltd" and "Limited" as equal, forgives typos, and sends a different suffix ("Acme
+  Foods" vs "Acme Foods Group") to a person. On the sample: 63 linked, 26 for review.
   ([matching.py](src/migration_toolkit/matching.py))
-- **Nothing lost in transit.** Row counts and money totals are taken on both sides and
-  reconciled; any difference is reported line by line.
-- **Re-runnable and reversible** *(in progress)*. Loads upsert on the legacy id and tag a batch id, so a
-  re-run updates instead of duplicating, and a batch can be rolled back.
-- Reasoning and rejected alternatives: [decision 0001](docs/decisions/0001-config-driven-migration.md).
+- **Bank details are modulus-checked** with my own [ukbankcheck](https://github.com/Itsraza099/ukbankcheck)
+  library, so typos are rejected now instead of failing as Direct Debits later.
+- **Reconciliation re-derives everything from the database**, not from the loader's own
+  report: rows in = outcomes out, change log, rejects, review queue, links, and money.
+- **A cutover runbook** with go/no-go checks and a rollback plan: [docs/runbook.md](docs/runbook.md).
+- Reasoning and rejected alternatives: [decision 0001](docs/decisions/0001-config-driven-migration.md),
+  [decision 0002](docs/decisions/0002-safe-load-design.md).
 
 ## Proving it's correct
 
 | Break it on purpose | What catches it | Status |
 |---|---|---|
-| Run the same load twice | Row count unchanged (upsert, not insert) | planned |
-| Lose a row between source and target | Reconciliation reports the gap | ✅ tested |
-| Add "Acme Widgets Limited" | Lands in the review band, not auto-merged | ✅ tested |
-| Roll back a batch | Target returns to its pre-load state | planned |
+| Run the same file twice | Second run inserts, updates and links nothing | ✅ tested, and checked in CI |
+| Roll back a batch | CRM identical to before (every column of every customer) | ✅ tested |
+| Roll back an older batch while a newer one is applied | Refused: newest first | ✅ tested |
+| Edit a migrated customer's value by hand after the load | Reconcile flags the annual value | ✅ tested |
+| Delete a legacy link | Reconcile flags the missing link | ✅ tested |
+| Reverse the order of the export | Same outcomes | ✅ tested |
+| A duplicate fills in a blank value | First dry run was £11,800 out; reconciliation caught it before anything was applied | ✅ found and fixed |
 
 ## Build progress
 
-- [x] Profiling, YAML mapping specs, dry-run CLI
-- [x] Fuzzy matching with confidence bands
-- [x] Control totals and reconciliation
-- [ ] Postgres upsert with batch ids and rollback
-- [ ] Bank-detail checks with [ukbankcheck](https://github.com/Itsraza099/ukbankcheck)
-- [ ] Cutover runbook and rollback plan
+- [x] Profiling and YAML mapping specs, with money and email cleaning
+- [x] Dry run, apply, re-run, rollback and reconcile against Postgres
+- [x] Fuzzy matching with confidence bands and a review queue
+- [x] Bank-detail checks with [ukbankcheck](https://github.com/Itsraza099/ukbankcheck)
+- [x] Cutover runbook and rollback plan
+- [x] CI rehearses the whole migration end to end on every push
 
 ## How I worked
 
@@ -79,12 +104,17 @@ own explanation of each concept. See all projects on [my profile](https://github
 <details>
 <summary><b>Run locally</b></summary>
 
-Needs [uv](https://docs.astral.sh/uv/).
+Needs [uv](https://docs.astral.sh/uv/) and Docker.
 
 ```bash
+cp .env.example .env
 make install
-uv run migrate profile samples/legacy_customers.csv
-uv run migrate dry-run mappings/customers.yaml samples/legacy_customers.csv --sum "Annual Value"
-make check
+make db                                  # Postgres on port 5433
+uv run python -m ukbankcheck download    # Vocalink tables for real bank checks
+make demo                                # seed the new CRM, dry run, then apply
+uv run migrate batches                   # find the batch id
+uv run migrate reconcile <batch-id>
+uv run migrate rollback <batch-id>
+make check                               # lint, types, 38 tests
 ```
 </details>
